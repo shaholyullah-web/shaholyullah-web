@@ -6,7 +6,7 @@
 
 Founder of **OU Production House** · Kurigram, Bangladesh 🇧🇩
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ouproduction.netlify.app-1f2630?style=for-the-badge&logo=netlify&logoColor=white)](https://ouproduction.netlify.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ouproduction.pages.dev-1f2630?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://ouproduction.pages.dev)
 [![Facebook](https://img.shields.io/badge/Facebook-OU%20Production%20House-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/OUProductionHouse)
 [![YouTube](https://img.shields.io/badge/YouTube-@olyullah1-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@olyullah1)
 [![Email](https://img.shields.io/badge/Email-shaholyullah@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaholyullah@gmail.com)
@@ -34,7 +34,7 @@ Founder of **OU Production House** · Kurigram, Bangladesh 🇧🇩
 ## 🎥 OU Production House
 
 A video production house creating educational videos, promos, documentaries and social media content.
-👉 See the work: **[ouproduction.netlify.app](https://ouproduction.netlify.app)**
+👉 See the work: **[ouproduction.pages.dev](https://ouproduction.pages.dev)**
 
 ## 🌐 Languages
 
